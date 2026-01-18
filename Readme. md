@@ -1,0 +1,83 @@
+Dear Hiring Team,
+
+Please find below my full-stack demo submission for the Inventory Management System project.
+
+---
+
+1️⃣ **GitHub Repository (Monorepo)**  
+https://github.com/rohitfukate/inventory-management-system  
+
+- Contains backend (Django + DRF + PostgreSQL) and frontend (Next.js + Tailwind CSS)  
+- Full CRUD, dashboard/visualization, and third-party API integration  
+- README includes local setup instructions, environment variables, deployment notes, and testing steps  
+
+---
+
+2️⃣ **Frontend Live Deployment (UI)**  
+https://inventory-frontend.vercel.app  
+
+- Register / Login  
+- Create, view, update, delete products  
+- Dashboard with live metrics (total products, top products, inventory value)  
+- Charts auto-refresh after CRUD operations  
+
+---
+
+3️⃣ **Backend Live Deployment (API)**  
+https://inventory-backend.onrender.com  
+
+- REST API Endpoints:  
+  - /api/products/ (GET, POST)  
+  - /api/products/<id>/ (PUT, DELETE)  
+  - /api/dashboard/ (GET)  
+  - /api/auth/register/ (POST)  
+  - /api/auth/login/ (POST)  
+  - /api/external-data/ (GET) – third-party API  
+
+---
+
+4️⃣ **Environment Variables (.env.example)**  
+Included in backend folder. Copy `.env.example` → `.env` and update:  
+- SECRET_KEY, DATABASE_URL, JWT_SECRET_KEY, THIRD_PARTY_API_KEY, ALLOWED_HOSTS  
+
+---
+
+5️⃣ **Screen Recording (3–5 min)**  
+https://drive.google.com/file/d/YOUR_SCREEN_RECORDING_LINK/view  
+
+- Shows full end-to-end workflow:  
+  - Open frontend  
+  - Perform CRUD operations  
+  - Dashboard / reports page  
+  - Third-party API feature  
+
+---
+
+6️⃣ **How to Test Locally**
+
+- Clone repo → Setup backend → Setup frontend → Run locally  
+- Step-by-step instructions are included in README  
+- Dashboard and third-party API features are fully functional  
+
+---
+
+7️⃣ **Optional PDF Submission**  
+Inventory_Management_System_Demo_Submission.pdf – one-page professional overview of project, instructions, and links  
+
+---
+
+**Tech Stack:**  
+- Backend: Python, Django, DRF, PostgreSQL, JWT  
+- Frontend: React, Next.js, Tailwind CSS, Recharts  
+- Deployment: Render (Backend) + Vercel (Frontend)  
+
+---
+
+This submission fulfills all demo task requirements, including live deployment, CRUD, dashboard visualization, third-party API, GitHub repo, README, and screen recording.
+
+Thank you for reviewing my submission. Please let me know if you need any additional information.
+
+Best regards,  
+Rohit Fukate  
+rohit.fukaterohit@gmail.com  
++91 8010218125
